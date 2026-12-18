@@ -1,0 +1,17 @@
+{
+  "name": "pmg-rfc-adr-architecture-decisions",
+  "displayName": "Writing Clear RFCs and Architecture Decision Records (ADRs) (Viết tài liệu RFC và nhật ký quyết định kiến trúc (ADR) rõ ràng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-rfc-adr-architecture-decisions",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Clear RFCs and Architecture Decision Records (ADRs) | Viết tài liệu RFC và nhật ký quyết định kiến trúc (ADR) rõ ràng - Soạn thảo đề xuất RFC có cấu trúc và bản ghi quyết định",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-rfc-adr-architecture-decisions (Viết tài liệu RFC và nhật ký quyết định kiến trúc (ADR) rõ ràng) to my current task",
+    "Validate inputs and checklist for pmg-rfc-adr-architecture-decisions"
+  ]
+}
